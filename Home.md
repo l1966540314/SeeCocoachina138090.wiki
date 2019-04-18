@@ -70,3 +70,9 @@ Protocol * __unsafe_unretained *class_copyProtocolList(Class cls, unsigned int *
 获取类 cls 遵守的所有协议，而 cls 的父类所遵守的协议不会获取到。第二个参数需要传一个 unsigned int 类型变量的地址，用于获取类 cls 所遵守的所有协议的数量。
 
 [runtime使用篇: Protocol相关](https://www.jianshu.com/p/cf3237859032)
+
+[iOS组件化开发实践](https://www.jianshu.com/p/f472fa9f0616)
+
+[IOS-组件化架构漫谈](https://www.cnblogs.com/oc-bowen/p/5885476.html)
+
+[iOS组件化方案的几种实现](https://www.cnblogs.com/fishbay/p/7216084.html)
